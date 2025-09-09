@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Projet_Java.Application.Controller.ModifyPairController" prefHeight="450.0" prefWidth="700.0">
+   <center>
+      <AnchorPane prefHeight="450.0" prefWidth="700.0">
+         <Label text="Modify Pair" style="-fx-font-size: 16px; -fx-font-weight: bold;" AnchorPane.topAnchor="20.0" AnchorPane.leftAnchor="300.0"/>
+
+         <Label text="Student 1" style="-fx-font-size: 14px;" AnchorPane.topAnchor="70.0" AnchorPane.leftAnchor="200.0"/>
+         <TextField fx:id="student1TextField" editable="false" prefWidth="150.0" AnchorPane.topAnchor="65.0" AnchorPane.leftAnchor="300.0"/>
+
+         <Label text="Student 2" style="-fx-font-size: 14px;" AnchorPane.topAnchor="120.0" AnchorPane.leftAnchor="200.0"/>
+         <TextField fx:id="student2TextField" editable="false" prefWidth="150.0" AnchorPane.topAnchor="115.0" AnchorPane.leftAnchor="300.0"/>
+
+         <Label text="Student 1 Grade" style="-fx-font-size: 14px;" AnchorPane.topAnchor="170.0" AnchorPane.leftAnchor="200.0"/>
+         <TextField fx:id="grade1TextField" prefWidth="150.0" AnchorPane.topAnchor="165.0" AnchorPane.leftAnchor="300.0"/>
+
+         <Label text="Student 2 Grade" style="-fx-font-size: 14px;" AnchorPane.topAnchor="220.0" AnchorPane.leftAnchor="200.0"/>
+         <TextField fx:id="grade2TextField" prefWidth="150.0" AnchorPane.topAnchor="215.0" AnchorPane.leftAnchor="300.0"/>
+
+         <Label text="Shared Grade" style="-fx-font-size: 14px;" AnchorPane.topAnchor="270.0" AnchorPane.leftAnchor="200.0"/>
+         <TextField fx:id="commonGradeTextField" prefWidth="150.0" AnchorPane.topAnchor="265.0" AnchorPane.leftAnchor="300.0"/>
+
+         <Label text="Submission Date" style="-fx-font-size: 14px;" AnchorPane.topAnchor="320.0" AnchorPane.leftAnchor="200.0"/>
+         <DatePicker fx:id="submissionDatePicker" AnchorPane.topAnchor="315.0" AnchorPane.leftAnchor="300.0"/>
+
+         <Button mnemonicParsing="false" onAction="#modifyPair" text="Modify" style="-fx-font-size: 14px; -fx-background-color: #4CAF50; -fx-text-fill: white;" AnchorPane.topAnchor="370.0" AnchorPane.leftAnchor="250.0"/>
+         <Button mnemonicParsing="false" onAction="#deletePair" text="Delete" style="-fx-font-size: 14px; -fx-background-color: #F44336; -fx-text-fill: white;" AnchorPane.topAnchor="370.0" AnchorPane.leftAnchor="350.0"/>
+      </AnchorPane>
+   </center>
+</BorderPane>
